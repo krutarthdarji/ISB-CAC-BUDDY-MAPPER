@@ -1,0 +1,6 @@
+{
+  "name": "ISB CAC Buddy Mapping",
+  "description": "Form to capture the background and future expected roles of ISB Hyderabad students and map them to their most relevant CAC Buddy.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
