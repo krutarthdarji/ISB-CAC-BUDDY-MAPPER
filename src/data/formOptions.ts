@@ -167,19 +167,19 @@ export const PRE_ISB_FUNCTIONS: Record<string, string[]> = {
 };
 
 export const CLUSTERS = [
-  'Cluster 1 (C1)',
-  'Cluster 2 (C2)',
-  'Cluster 3 (C3)'
+  'Cluster 1 (Consulting & IB)',
+  'Cluster 2 (Technology & BFSI & FMCG)',
+  'Cluster 3 (Conglomerates & Rest)'
 ];
 
 export const TARGET_INDUSTRIES: Record<string, string[]> = {
-  'Cluster 1 (C1)': [
+  'Cluster 1 (Consulting & IB)': [
     'Business / Strategy Consulting',
     'Analytics & Data Science',
     'Investment Advisory',
     'IT / Technology Consulting'
   ],
-  'Cluster 2 (C2)': [
+  'Cluster 2 (Technology & BFSI & FMCG)': [
     'Product Management (Technology)',
     'Business Strategy',
     'General Management',
@@ -188,7 +188,7 @@ export const TARGET_INDUSTRIES: Record<string, string[]> = {
     'Digital & Growth Marketing',
     'Sales Management'
   ],
-  'Cluster 3 (C3)': [
+  'Cluster 3 (Conglomerates & Rest)': [
     'General Management',
     'Operations',
     'Brand Marketing',

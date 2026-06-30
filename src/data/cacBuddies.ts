@@ -9,7 +9,7 @@ export const CAC_BUDDIES: CacBuddy[] = [
     preIsbFunction: 'Software Engineer',
     targetIndustry: 'Product Management (Technology)',
     targetFunction: 'Product Manager / Senior Product Manager',
-    cluster: 'Cluster 2 (C2)',
+    cluster: 'Cluster 2 (Technology & BFSI & FMCG)',
     avatarUrl: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&q=80&w=200',
     bio: 'Ex-Microsoft Software Engineer, placed as Senior PM at a tier-1 Tech firm. Specializes in Tech-to-PM transitions, resume reviews, and case interview prep.'
   },
@@ -21,7 +21,7 @@ export const CAC_BUDDIES: CacBuddy[] = [
     preIsbFunction: 'Technical Consultant',
     targetIndustry: 'IT / Technology Consulting',
     targetFunction: 'Digital Transformation Consulting',
-    cluster: 'Cluster 1 (C1)',
+    cluster: 'Cluster 1 (Consulting & IB)',
     avatarUrl: 'https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&q=80&w=200',
     bio: 'Ex-Infosys Consultant. Transitioned into Technology Consulting at a Big 4 firm. Expert in structuring answers for IT consulting cases.'
   },
@@ -33,7 +33,7 @@ export const CAC_BUDDIES: CacBuddy[] = [
     preIsbFunction: 'Consultant',
     targetIndustry: 'Business / Strategy Consulting',
     targetFunction: 'Management Consulting',
-    cluster: 'Cluster 1 (C1)',
+    cluster: 'Cluster 1 (Consulting & IB)',
     avatarUrl: 'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&q=80&w=200',
     bio: 'Worked at a boutique consulting firm before ISB. Placed at McKinsey & Co. Specialist in McKinsey Problem Solving Test (PST) and case preparation.'
   },
@@ -45,7 +45,7 @@ export const CAC_BUDDIES: CacBuddy[] = [
     preIsbFunction: 'Credit Analyst',
     targetIndustry: 'General Finance',
     targetFunction: 'Corporate Finance',
-    cluster: 'Cluster 2 (C2)',
+    cluster: 'Cluster 2 (Technology & BFSI & FMCG)',
     avatarUrl: 'https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&q=80&w=200',
     bio: 'Ex-ICICI Bank Credit Analyst. Placed in Corporate Finance leadership program. Can guide on finance fundamentals and leadership interviews.'
   },
@@ -57,7 +57,7 @@ export const CAC_BUDDIES: CacBuddy[] = [
     preIsbFunction: 'Brand Manager',
     targetIndustry: 'Brand Marketing',
     targetFunction: 'Brand / Marketing Manager',
-    cluster: 'Cluster 3 (C3)',
+    cluster: 'Cluster 3 (Conglomerates & Rest)',
     avatarUrl: 'https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&fit=crop&q=80&w=200',
     bio: 'Ex-HUL Brand Executive. Placed at ITC in Marketing. Expert in FMCG marketing cases, retail sales pitches, and mock placement reviews.'
   },
@@ -69,7 +69,7 @@ export const CAC_BUDDIES: CacBuddy[] = [
     preIsbFunction: 'IB Analyst / Associate',
     targetIndustry: 'Investment Advisory',
     targetFunction: 'Investment Banking Associate',
-    cluster: 'Cluster 1 (C1)',
+    cluster: 'Cluster 1 (Consulting & IB)',
     avatarUrl: 'https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&q=80&w=200',
     bio: 'Former Goldman Sachs analyst. Placed in Private Equity advisory. Perfect mentor for finance-heavy roles and M&A valuation prep.'
   },
@@ -81,7 +81,7 @@ export const CAC_BUDDIES: CacBuddy[] = [
     preIsbFunction: 'Category Management',
     targetIndustry: 'Category & Product Management',
     targetFunction: 'Category Manager',
-    cluster: 'Cluster 3 (C3)',
+    cluster: 'Cluster 3 (Conglomerates & Rest)',
     avatarUrl: 'https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&q=80&w=200',
     bio: 'D2C Startup founder before ISB, placed at Amazon. Passionate about Category management, growth strategy, and supply chain.'
   },
@@ -93,7 +93,7 @@ export const CAC_BUDDIES: CacBuddy[] = [
     preIsbFunction: 'Plant / Operations Manager',
     targetIndustry: 'Operations',
     targetFunction: 'Business Operations',
-    cluster: 'Cluster 3 (C3)',
+    cluster: 'Cluster 3 (Conglomerates & Rest)',
     avatarUrl: 'https://images.unsplash.com/photo-1519345182560-3f2917c472ef?auto=format&fit=crop&q=80&w=200',
     bio: 'Ex-Tata Motors Plant Manager. Placed in Amazon Pathways Operations program. Expert in supply chain, logistics, and behavioral STAR-format answers.'
   },
@@ -105,7 +105,7 @@ export const CAC_BUDDIES: CacBuddy[] = [
     preIsbFunction: 'Founder / Co-Founder',
     targetIndustry: 'Business Strategy',
     targetFunction: 'Strategy & Corporate Development',
-    cluster: 'Cluster 2 (C2)',
+    cluster: 'Cluster 2 (Technology & BFSI & FMCG)',
     avatarUrl: 'https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&q=80&w=200',
     bio: 'Ex-Founder of a boutique design agency, placed in Corporate Strategy at Mahindra. Guidance on general management, startup exits, and resume crafting.'
   }
