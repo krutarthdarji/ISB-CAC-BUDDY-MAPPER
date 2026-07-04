@@ -5,6 +5,8 @@ import { checkHasSubmitted, submitResponse } from './lib/sheets';
 import { StudentResponse } from './types';
 import { CacForm } from './components/CacForm';
 import { SuccessView } from './components/SuccessView';
+import { ClosedView } from './components/ClosedView';
+import { ACCEPTING_RESPONSES } from './config';
 
 export default function App() {
   // App login/session state
@@ -21,6 +23,7 @@ export default function App() {
   // Sync back button / refresh checking
   useEffect(() => {
     // Check if session exists in localStorage
+    if (!ACCEPTING_RESPONSES) return; // Skip if responses are closed
     const savedEmail = localStorage.getItem('isb_cac_session_email');
     const savedName = localStorage.getItem('isb_cac_session_name');
     if (savedEmail && savedName) {
@@ -92,10 +95,13 @@ export default function App() {
 
   return (
     <div className={`min-h-screen bg-slate-50 text-slate-900 flex justify-center font-sans p-4 md:p-6 selection:bg-slate-100 ${
-      signedIn ? 'items-start pt-6 md:pt-12' : 'items-center'
+      (signedIn && ACCEPTING_RESPONSES) ? 'items-start pt-6 md:pt-12' : 'items-center'
     }`}>
       
-      {isCheckingSubmission ? (
+      {!ACCEPTING_RESPONSES ? (
+        /* Form Closed Screen */
+        <ClosedView />
+      ) : isCheckingSubmission ? (
         /* Loading State */
         <div className="flex flex-col items-center justify-center py-20 gap-4">
           <div className="w-10 h-10 border-4 border-slate-200 border-t-slate-800 rounded-full animate-spin"></div>
